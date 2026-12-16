@@ -375,3 +375,103 @@ h3 {
 .tile-link {
   margin-top: 14px;
 }
+
+/* Conference and event email signup. */
+#notify {
+  scroll-margin-top: 24px;
+}
+
+.banner .btn-outline {
+  margin-left: 8px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+}
+
+.banner .btn-outline:hover {
+  background: rgba(255,255,255,.12);
+}
+
+.notify-layout {
+  align-items: center;
+  gap: 40px;
+}
+
+.notify-form .field-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 650;
+  margin-bottom: 8px;
+}
+
+.notify-input-row {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.notify-input-row input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  font: inherit;
+  font-size: 16px;
+  padding: 12px 14px;
+  border: 1px solid #a8bbb0;
+  border-radius: 4px;
+  background: white;
+  color: var(--ink);
+}
+
+.notify-input-row .btn {
+  margin: 0;
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.notify-input-row .btn:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+
+.notify-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 14px;
+  margin-top: 18px;
+}
+
+.notify-consent input {
+  margin-top: 5px;
+  accent-color: var(--accent);
+  flex: 0 0 auto;
+}
+
+.notify-form .notify-privacy {
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.notify-form .notify-status {
+  margin-top: 14px;
+  font-weight: 650;
+  color: var(--accent);
+}
+
+.notify-form .notify-status[data-state="error"] {
+  color: #9a3737;
+}
+
+.notify-form :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .notify-layout { gap: 20px; }
+  .notify-input-row { flex-direction: column; }
+  .banner .btn-outline { margin-left: 0; }
+}
