@@ -8,6 +8,11 @@ const routes = {
     title: 'Partners',
     section: 'partners',
   },
+  '#notify': {
+    navigation: 'notify',
+    title: 'Get updates',
+    section: 'notify',
+  },
 };
 
 const pages = document.querySelectorAll('.page');
@@ -15,9 +20,10 @@ const navigationLinks = document.querySelectorAll('[data-nav]');
 
 function renderRoute() {
   const route = routes[window.location.hash] ?? routes['#about'];
+  const activePage = route.page ?? document.querySelector('.page.active')?.id ?? 'about';
 
   for (const page of pages) {
-    page.classList.toggle('active', page.id === route.page);
+    page.classList.toggle('active', page.id === activePage);
   }
 
   for (const link of navigationLinks) {
