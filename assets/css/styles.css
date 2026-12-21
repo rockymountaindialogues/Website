@@ -392,17 +392,6 @@ h3 {
   scroll-margin-top: 24px;
 }
 
-.banner .btn-outline {
-  margin-left: 8px;
-  border: 1px solid #fff;
-  background: transparent;
-  color: #fff;
-}
-
-.banner .btn-outline:hover {
-  background: rgba(255,255,255,.12);
-}
-
 .notify-layout {
   align-items: center;
   gap: 40px;
@@ -484,5 +473,4 @@ h3 {
 @media (max-width: 700px) {
   .notify-layout { gap: 20px; }
   .notify-input-row { flex-direction: column; }
-  .banner .btn-outline { margin-left: 0; }
 }
