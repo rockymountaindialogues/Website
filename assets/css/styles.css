@@ -223,6 +223,12 @@ h3 {
   background: linear-gradient(130deg,#edf4ef,#dfeae2);
 }
 
+.event-signup {
+  inline-size: min(225px,100%);
+  padding-inline: 6px;
+  text-align: center;
+}
+
 .details {
   display: grid;
   grid-template-columns: repeat(3,1fr);
@@ -254,6 +260,11 @@ h3 {
   display: block;
   color: var(--muted);
   margin-top: 6px;
+}
+
+.detail .event-time {
+  min-height: 2lh;
+  translate: 1px;
 }
 
 .status {
